@@ -8,15 +8,11 @@ With hands-on experience in enterprise-scale and open-source environments, I hav
 
 Driven by curiosity and continuous learning, I am always exploring emerging technologies to solve real-world challenges and create meaningful impact through data and AI.
 ### - Contact : **workwithutsav2902@gmail.com**
- <br><br><br>
-
 <!-- <h2 >🤝 Connect with me 🤝</h2>
 <br/>
 <a href="https://www.linkedin.com/in/utsav-singh-2923uv2824//" target="_blank" style="text-decoration: none;">
   <img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
 </a> -->
-
- <br><br>
 <h2 >⚒️ Languages-Frameworks-Tools ⚒️</h2>
 <br/>
 <div align="center">
