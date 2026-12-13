@@ -21,7 +21,7 @@ Driven by curiosity and continuous learning, I am always exploring emerging tech
 <br/>
 <div align="center">
     <img src="https://skillicons.dev/icons?i=react,github,tailwind,git,nodejs" />
-    <img src="https://skillicons.dev/icons?i=python,javascript,mongodb,c,cpp,java,Iot"/>
+    <img src="https://skillicons.dev/icons?i=python,javascript,mongodb,c,cpp,java,fastapi,docker,kubernetes"/>
 </div>
 <div>
 <div style="display: flex; justify-content: flex-start; margin-bottom: 20px;">
