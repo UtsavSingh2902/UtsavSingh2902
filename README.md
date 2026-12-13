@@ -2,9 +2,11 @@
 
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Noto+Sans+Display&weight=600&size=40&pause=600&color=F7F7F7&background=FFFFFF00&vCenter=true&random=false&width=503&height=65&lines=Hi+There+%F0%9F%91%8B!;I+am+Utsav+Singh.+;I+am+a+Developer.;I+am+a+Coder.)](https://git.io/typing-svg)<img align="right" alt="Coding" width="350" src="https://cdn.dribbble.com/users/1292677/screenshots/6139167/avento.gif"/>
 
-I am a fourth-year B.Tech student majoring in Computer Science and Engineering and my passion for software Development and coding continues to grow. I'm currently focused on learning new technologies, which helps build fundamental logic building towards coding. 
+As a Data & AI Engineer, I am passionate about building reliable, scalable, and intelligent solutions by leveraging data engineering, artificial intelligence, and machine learning.
 
-This dynamic journey turns challenges into opportunities for learning and growth in the ever-evolving tech landscape.
+With hands-on experience in enterprise-scale and open-source environments, I have developed expertise in backend development, data engineering, system design, and AI-driven applications. I enjoy building robust data pipelines, optimizing workflows, and transforming complex data into actionable insights that drive business value.
+
+Driven by curiosity and continuous learning, I am always exploring emerging technologies to solve real-world challenges and create meaningful impact through data and AI.
 ### - Contact : **workwithutsav2902@gmail.com**
  <br><br><br>
 
