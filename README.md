@@ -10,11 +10,11 @@ Driven by curiosity and continuous learning, I am always exploring emerging tech
 ### - Contact : **workwithutsav2902@gmail.com**
  <br><br><br>
 
-<h2 >🤝 Connect with me 🤝</h2>
+<!-- <h2 >🤝 Connect with me 🤝</h2>
 <br/>
 <a href="https://www.linkedin.com/in/utsav-singh-2923uv2824//" target="_blank" style="text-decoration: none;">
   <img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-</a>
+</a> -->
 
  <br><br>
 <h2 >⚒️ Languages-Frameworks-Tools ⚒️</h2>
